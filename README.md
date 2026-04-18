@@ -32,7 +32,5 @@ The goal is to explore pricing patterns, discount strategies, and customer satis
 * Use discount strategy as a lever to boost review count
 * Prioritize top categories for inventory and ad spend
 
-## 📷 Dashboard Preview
-![Dashboard](visuals/dashboard.png)
 
 ## 📁 Project Structure
